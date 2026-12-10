@@ -1,0 +1,26 @@
+services:
+  db:
+    image: redis:alpine
+    volumes:
+      - tasks_data:/data
+    networks:
+      - tasks_network
+
+  api:
+    build: .
+    
+    # TODO 1 : Indiquer que ce service dépend du démarrage de "db"
+    ................
+
+    
+    # TODO 2 : Port conteneur seul sans port hôte fixe pour permettre le scaling
+   .................
+
+    networks:
+      - tasks_network
+
+    # TODO 3 : Déclarer le volume utilisé dans ce fichier
+   ....................
+
+    # TODO 4 : Déclarer le réseau utilisé dans ce fichier
+      ....................
